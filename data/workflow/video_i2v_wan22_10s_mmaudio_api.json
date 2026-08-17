@@ -1,0 +1,233 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 43,
+      "steps": 12,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "48",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "55",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "9_MAIN_RENDER / 12 STEPS / CFG 5 / FIXED SEED"
+    }
+  },
+  "6": {
+    "inputs": {
+      "text": "A realistic cinematic vertical video. The subject in the reference image stands on a rainy neon city street at night, wet asphalt reflecting colorful lights. Subtle wind moves the subject's hair and coat as the subject slowly turns toward the camera. Natural body movement, stable background, realistic lighting, smooth motion, fine detail.",
+      "clip": [
+        "38",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "5_POSITIVE_PROMPT"
+    }
+  },
+  "7": {
+    "inputs": {
+      "text": "blurry, low quality, distorted face, deformed body, extra limbs, bad anatomy, bad hands, duplicate person, flicker, unstable background, glitch, warped motion, plastic skin, cartoon, anime, text, watermark, logo",
+      "clip": [
+        "38",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "6_NEGATIVE_PROMPT"
+    }
+  },
+  "8": {
+    "inputs": {
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 32,
+      "temporal_overlap": 8,
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "39",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "10_TILED_VAE_DECODE / TILE 256"
+    }
+  },
+  "37": {
+    "inputs": {
+      "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "1_WAN22_5B_DIFFUSION_MODEL"
+    }
+  },
+  "38": {
+    "inputs": {
+      "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "type": "wan",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "2_UMT5_TEXT_ENCODER"
+    }
+  },
+  "39": {
+    "inputs": {
+      "vae_name": "wan2.2_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "3_WAN22_VAE"
+    }
+  },
+  "48": {
+    "inputs": {
+      "shift": 8,
+      "model": [
+        "37",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingSD3",
+    "_meta": {
+      "title": "8_MODEL_SAMPLING_SD3 / SHIFT 8"
+    }
+  },
+  "55": {
+    "inputs": {
+      "width": 480,
+      "height": 832,
+      "length": 121,
+      "batch_size": 1,
+      "vae": [
+        "39",
+        0
+      ],
+      "start_image": [
+        "56",
+        0
+      ]
+    },
+    "class_type": "Wan22ImageToVideoLatent",
+    "_meta": {
+      "title": "7_WAN22_I2V_LATENT / 480x832 / 121 FRAMES"
+    }
+  },
+  "56": {
+    "inputs": {
+      "image": "LTX_8GB_9x16_10s_CLEAN_00001.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "4_INPUT_IMAGE / SUBSTITUTE ME"
+    }
+  },
+  "57": {
+    "inputs": {
+      "fps": 12,
+      "images": [
+        "8",
+        0
+      ],
+      "audio": [
+        "62",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "14_CREATE VIDEO / AUDIO MUX / 12 FPS"
+    }
+  },
+  "58": {
+    "inputs": {
+      "filename_prefix": "video/WAN22_5B_480P_10S_8GB",
+      "format": "auto",
+      "codec": "auto",
+      "video": [
+        "57",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "15_SAVE VIDEO WITH MMAUDIO / MP4"
+    }
+  },
+  "60": {
+    "inputs": {
+      "mmaudio_model": "mmaudio_large_44k_v2_fp16.safetensors",
+      "base_precision": "fp16"
+    },
+    "class_type": "MMAudioModelLoader",
+    "_meta": {
+      "title": "11_MMAUDIO MODEL / 44KHZ FP16"
+    }
+  },
+  "61": {
+    "inputs": {
+      "vae_model": "mmaudio_vae_44k_fp16.safetensors",
+      "synchformer_model": "mmaudio_synchformer_fp16.safetensors",
+      "clip_model": "apple_DFN5B-CLIP-ViT-H-14-384_fp16.safetensors",
+      "mode": "44k",
+      "precision": "fp16"
+    },
+    "class_type": "MMAudioFeatureUtilsLoader",
+    "_meta": {
+      "title": "12_MMAUDIO FEATURES / 44KHZ FP16"
+    }
+  },
+  "62": {
+    "inputs": {
+      "duration": 10.08,
+      "steps": 25,
+      "cfg": 4.5,
+      "seed": 0,
+      "prompt": "music, speech, distorted audio, low quality",
+      "negative_prompt": false,
+      "mask_away_clip": true,
+      "force_offload": true,
+      "mmaudio_model": [
+        "60",
+        0
+      ],
+      "feature_utils": [
+        "61",
+        0
+      ],
+      "images": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "MMAudioSampler",
+    "_meta": {
+      "title": "13_MMAUDIO GENERATE / 10.08 SEC / OFFLOAD"
+    }
+  }
+}

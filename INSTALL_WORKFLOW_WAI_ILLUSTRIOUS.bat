@@ -1,0 +1,3 @@
+@echo off
+call "%~dp0INSTALL_IAAAAMAGE_TXT2IMG_ANIMAGINE_FIXED.bat" %*
+

@@ -1,0 +1,11 @@
+ZEROVRAM STUDIO VOICE COMPONENTS
+
+The patch does not bundle third-party model weights.
+Models are downloaded on first use.
+
+- Silero Models: MIT license. Russian v5_5_ru is used.
+- faster-whisper: MIT license.
+- PyTorch, NumPy, SoundDevice and SoundFile retain their own licenses.
+
+The Anime-lite preset is a playback/style preset over the Silero Baya
+speaker. It is not a clone of a real actor or copyrighted character.

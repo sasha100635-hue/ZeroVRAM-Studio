@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "generated_for": "ZeroVRAM Studio",
+  "comfyui": {
+    "required_for_core_app": false,
+    "repository": "https://github.com/Comfy-Org/ComfyUI",
+    "releases_api": "https://api.github.com/repos/Comfy-Org/ComfyUI/releases/latest",
+    "default_relative_root": "external/ComfyUI_windows_portable/ComfyUI"
+  },
+  "models": [
+    {
+      "id": "animagine_xl_4_opt",
+      "role": "checkpoint",
+      "expected_filename": "animagine-xl-4.0-opt.safetensors",
+      "target_subdirectory": "models/checkpoints",
+      "required": true,
+      "source_url": "https://huggingface.co/cagliostrolab/animagine-xl-4.0/resolve/main/animagine-xl-4.0-opt.safetensors",
+      "size_bytes": 6938350040,
+      "sha256": "6327eca98bfb6538dd7a4edce22484a1bbc57a8cff6b11d075d40da1afb847ac",
+      "license_note": "OpenRAIL++ model; review the source model card before use."
+    },
+    {
+      "id": "wai_nsfw_illustrious_15",
+      "role": "checkpoint",
+      "expected_filename": "WAI-Nsfw-Illustrious-15.safetensors",
+      "target_subdirectory": "models/checkpoints",
+      "required": true,
+      "source_url": "https://huggingface.co/wiikoo/checkpoint/resolve/main/Illustrious/WAI-Nsfw-Illustrious-15.safetensors",
+      "size_bytes": 6938040682,
+      "sha256": "befc694a296f75e996488ebf9f9db8a1493bd059b6e704b975829e87d5aeb4fa",
+      "license_note": "Verified mirror of WAI v15 by exact filename and SHA-256; review upstream usage terms."
+    },
+    {
+      "id": "juggernaut_xl_ragnarok",
+      "role": "checkpoint",
+      "expected_filename": "juggernautXL_ragnarok.safetensors",
+      "target_subdirectory": "models/checkpoints",
+      "required": true,
+      "source_url": "https://huggingface.co/prolapse/xl4supir/resolve/main/juggernautXL_ragnarok.safetensors",
+      "size_bytes": 7105350162,
+      "sha256": "dd08fa32f98d05a2443ca1419e46df1575a0811f6e3b246d9dd47ff20f5eb66a",
+      "license_note": "Verified model mirror; review the source model card and upstream Juggernaut XL terms."
+    },
+    {
+      "id": "hunyuan15_i2v_unet",
+      "role": "diffusion_model",
+      "expected_filename": "hunyuanvideo1.5_480p_i2v_cfg_distilled_fp8_scaled.safetensors",
+      "target_subdirectory": "models/diffusion_models",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_480p_i2v_cfg_distilled_fp8_scaled.safetensors",
+      "size_bytes": 8330399746,
+      "sha256": "de20a37a0dda1532042d776b63f8d7d773fc4f6c67181b5d310a18c4e8388311",
+      "license_note": "Comfy-Org repackaged model; review repository model card."
+    },
+    {
+      "id": "hunyuan15_qwen_text_encoder",
+      "role": "text_encoder",
+      "expected_filename": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "target_subdirectory": "models/text_encoders",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "size_bytes": 9384670680,
+      "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4",
+      "license_note": "Comfy-Org repackaged model; review repository model card."
+    },
+    {
+      "id": "hunyuan15_byt5_text_encoder",
+      "role": "text_encoder",
+      "expected_filename": "byt5_small_glyphxl_fp16.safetensors",
+      "target_subdirectory": "models/text_encoders",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/byt5_small_glyphxl_fp16.safetensors",
+      "size_bytes": 438643184,
+      "sha256": "516910bb4c9b225370290e40585d1b0e6c8cd3583690f7eec2f7fb593990fb48",
+      "license_note": "Comfy-Org repackaged model; review repository model card."
+    },
+    {
+      "id": "hunyuan15_sigclip_vision",
+      "role": "clip_vision",
+      "expected_filename": "sigclip_vision_patch14_384.safetensors",
+      "target_subdirectory": "models/clip_vision",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/clip_vision/sigclip_vision_patch14_384.safetensors",
+      "size_bytes": 856505640,
+      "sha256": "1fee501deabac72f0ed17610307d7131e3e9d1e838d0363aa3c2b97a6e03fb33",
+      "license_note": "Comfy-Org repackaged model; review repository model card."
+    },
+    {
+      "id": "hunyuan15_vae",
+      "role": "vae",
+      "expected_filename": "hunyuanvideo15_vae_fp16.safetensors",
+      "target_subdirectory": "models/vae",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/vae/hunyuanvideo15_vae_fp16.safetensors",
+      "size_bytes": 2521292758,
+      "sha256": "e7c3091949c27e2d55ae6d5df917b99dadfebbf308e5a50d0ade0d16c90297ae",
+      "license_note": "Comfy-Org repackaged model; review repository model card."
+    },
+    {
+      "id": "ltx23_distilled_unet",
+      "role": "diffusion_model",
+      "expected_filename": "ltx-2.3-22b-distilled_transformer_only_fp8_scaled.safetensors",
+      "target_subdirectory": "models/diffusion_models",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/diffusion_models/ltx-2.3-22b-distilled_transformer_only_fp8_scaled.safetensors",
+      "size_bytes": 23470368784,
+      "sha256": "412ad3606a480963666ad44ad9e0edea5360ee304ff2395cf9e0017e8cc53474",
+      "license_note": "LTX-2 Community License Agreement applies; review before download."
+    },
+    {
+      "id": "ltx23_gemma_text_encoder",
+      "role": "text_encoder",
+      "expected_filename": "gemma_3_12B_it_fp4_mixed.safetensors",
+      "target_subdirectory": "models/text_encoders",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors",
+      "size_bytes": 9447702218,
+      "sha256": "aaca463d11e6d8d2a4bdb0d6299214c15ef78a3f73e0ef8113d5a9d0219b3f6d",
+      "license_note": "Review Gemma and LTX repository terms before download."
+    },
+    {
+      "id": "ltx23_text_projection",
+      "role": "text_encoder",
+      "expected_filename": "ltx-2.3_text_projection_bf16.safetensors",
+      "target_subdirectory": "models/text_encoders",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/text_encoders/ltx-2.3_text_projection_bf16.safetensors",
+      "size_bytes": 2312149072,
+      "sha256": "911d59bb4cb7708179c9a0045ea0fe41212ecfb77aed3a02702b7c0a8274911f",
+      "license_note": "LTX-2 Community License Agreement applies; review before download."
+    },
+    {
+      "id": "ltx23_video_vae",
+      "role": "vae",
+      "expected_filename": "LTX23_video_vae_bf16.safetensors",
+      "target_subdirectory": "models/vae",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/vae/LTX23_video_vae_bf16.safetensors",
+      "size_bytes": 1452258578,
+      "sha256": "01ea62d09bc139f95c5dee7b5c062ad6a3e6cd8be910a1983ac02e7eb5b8ee3b",
+      "license_note": "LTX-2 Community License Agreement applies; review before download."
+    },
+    {
+      "id": "ltx23_audio_vae",
+      "role": "audio_vae",
+      "expected_filename": "LTX23_audio_vae_bf16.safetensors",
+      "target_subdirectory": "models/vae",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/vae/LTX23_audio_vae_bf16.safetensors",
+      "size_bytes": 364855188,
+      "sha256": "5bc10fa4adecf99dda132d916e23048cbd56797702c5fa50eb5d2079048a38c3",
+      "license_note": "LTX-2 Community License Agreement applies; review before download."
+    },
+    {
+      "id": "wan22_ti2v_unet",
+      "role": "diffusion_model",
+      "expected_filename": "wan2.2_ti2v_5B_fp16.safetensors",
+      "target_subdirectory": "models/diffusion_models",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+      "size_bytes": 9999658848,
+      "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e",
+      "license_note": "Comfy-Org repackaged Wan model; review repository model card."
+    },
+    {
+      "id": "wan22_umt5_text_encoder",
+      "role": "text_encoder",
+      "expected_filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "target_subdirectory": "models/text_encoders",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "size_bytes": 6735906897,
+      "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+      "license_note": "Shared official Comfy-Org Wan text encoder; review repository model card."
+    },
+    {
+      "id": "wan22_vae",
+      "role": "vae",
+      "expected_filename": "wan2.2_vae.safetensors",
+      "target_subdirectory": "models/vae",
+      "required": true,
+      "source_url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors",
+      "size_bytes": 1409400960,
+      "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+      "license_note": "Comfy-Org repackaged Wan model; review repository model card."
+    },
+    {
+      "id": "mmaudio_large_44k_v2",
+      "role": "audio_model",
+      "expected_filename": "mmaudio_large_44k_v2_fp16.safetensors",
+      "target_subdirectory": "models/mmaudio",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/MMAudio_safetensors/resolve/main/mmaudio_large_44k_v2_fp16.safetensors",
+      "size_bytes": 2061198424,
+      "sha256": "a61378951ba4e8bfde2e977c0ad8211a7e02e1e92fd6a5b1c258a6464c1d102f",
+      "license_note": "MIT repository; review included component licenses."
+    },
+    {
+      "id": "mmaudio_apple_clip",
+      "role": "clip_vision",
+      "expected_filename": "apple_DFN5B-CLIP-ViT-H-14-384_fp16.safetensors",
+      "target_subdirectory": "models/mmaudio",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/MMAudio_safetensors/resolve/main/apple_DFN5B-CLIP-ViT-H-14-384_fp16.safetensors",
+      "size_bytes": 1973509450,
+      "sha256": "d8ad903a79adc2b29bacfeedabfa3d78b03d36d3b4dcb885c0649fe8c5d763cb",
+      "license_note": "MIT repository; review included component licenses."
+    },
+    {
+      "id": "mmaudio_synchformer",
+      "role": "synchformer",
+      "expected_filename": "mmaudio_synchformer_fp16.safetensors",
+      "target_subdirectory": "models/mmaudio",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/MMAudio_safetensors/resolve/main/mmaudio_synchformer_fp16.safetensors",
+      "size_bytes": 474981098,
+      "sha256": "b8d05128c76da6ee88720a89d25a5f86c603589883d02b53f563c3c66afe3581",
+      "license_note": "MIT repository; review included component licenses."
+    },
+    {
+      "id": "mmaudio_vae_44k",
+      "role": "audio_vae",
+      "expected_filename": "mmaudio_vae_44k_fp16.safetensors",
+      "target_subdirectory": "models/mmaudio",
+      "required": true,
+      "source_url": "https://huggingface.co/Kijai/MMAudio_safetensors/resolve/main/mmaudio_vae_44k_fp16.safetensors",
+      "size_bytes": 610966060,
+      "sha256": "2598189f081bd10c86975106e5b6e2490168667429a75b52d77671283f245649",
+      "license_note": "MIT repository; review included component licenses."
+    }
+  ],
+  "custom_nodes": [
+    {
+      "id": "comfyui_kjnodes",
+      "repository": "https://github.com/kijai/ComfyUI-KJNodes.git",
+      "directory": "ComfyUI-KJNodes",
+      "class_types": ["ImageResizeKJv2"]
+    },
+    {
+      "id": "comfyui_video_helper_suite",
+      "repository": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git",
+      "directory": "ComfyUI-VideoHelperSuite",
+      "class_types": ["VHS_VideoCombine"]
+    },
+    {
+      "id": "comfyui_mmaudio",
+      "repository": "https://github.com/kijai/ComfyUI-MMAudio.git",
+      "directory": "ComfyUI-MMAudio",
+      "class_types": ["MMAudioFeatureUtilsLoader", "MMAudioModelLoader", "MMAudioSampler"]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "animagine_t2i",
+      "files": ["anime_image_txt2img_animagine_fixed.json", "image_t2i_animagine_api_reference.json"],
+      "kind": "image",
+      "required_model_ids": ["animagine_xl_4_opt"],
+      "custom_node_ids": []
+    },
+    {
+      "id": "animagine_i2i",
+      "files": ["image_i2i_animagine_api.json"],
+      "kind": "image",
+      "required_model_ids": ["animagine_xl_4_opt"],
+      "custom_node_ids": []
+    },
+    {
+      "id": "wai_illustrious_t2i",
+      "files": ["iaaaamage_txt2img_animagine_fixed.json"],
+      "kind": "image",
+      "required_model_ids": ["wai_nsfw_illustrious_15"],
+      "custom_node_ids": []
+    },
+    {
+      "id": "juggernaut_t2i",
+      "files": ["localnex_juggernaut_portrait_api.json", "ragnarek image_txt2img_animagine_fixed.json"],
+      "kind": "image",
+      "required_model_ids": ["juggernaut_xl_ragnarok"],
+      "custom_node_ids": []
+    },
+    {
+      "id": "hunyuan15_i2v",
+      "files": ["HunyuanVideo15_I2V_9x16_10s_24fps_RTX2060S_READY.json", "video_i2v_hunyuan15_10s_no_audio_api.json"],
+      "kind": "video",
+      "required_model_ids": ["hunyuan15_i2v_unet", "hunyuan15_qwen_text_encoder", "hunyuan15_byt5_text_encoder", "hunyuan15_sigclip_vision", "hunyuan15_vae"],
+      "custom_node_ids": []
+    },
+    {
+      "id": "ltx23_i2v_video_only",
+      "files": ["video_i2v_ltx23_5s_video_only_api.json"],
+      "kind": "video",
+      "required_model_ids": ["ltx23_distilled_unet", "ltx23_gemma_text_encoder", "ltx23_text_projection", "ltx23_video_vae"],
+      "custom_node_ids": ["comfyui_kjnodes", "comfyui_video_helper_suite"]
+    },
+    {
+      "id": "ltx23_i2v_audio",
+      "files": ["video_i2v_ltx23_5s_audio_api.json"],
+      "kind": "video",
+      "required_model_ids": ["ltx23_distilled_unet", "ltx23_gemma_text_encoder", "ltx23_text_projection", "ltx23_video_vae", "ltx23_audio_vae"],
+      "custom_node_ids": ["comfyui_kjnodes", "comfyui_video_helper_suite"]
+    },
+    {
+      "id": "wan22_i2v_mmaudio",
+      "files": ["video_i2v_wan22_10s_mmaudio_api.json"],
+      "kind": "video",
+      "required_model_ids": ["wan22_ti2v_unet", "wan22_umt5_text_encoder", "wan22_vae", "mmaudio_large_44k_v2", "mmaudio_apple_clip", "mmaudio_synchformer", "mmaudio_vae_44k"],
+      "custom_node_ids": ["comfyui_mmaudio"]
+    }
+  ]
+}

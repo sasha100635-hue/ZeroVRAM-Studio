@@ -1,0 +1,91 @@
+# Python environments and caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build and binary distribution artifacts
+build/
+dist/
+release/
+release_build_temp/
+YumikoNuitkaBuildTemp*/
+*.spec
+
+# Local backups and reports
+_patch_backups/
+_codex_backups/
+_codex_reports/
+_stock_cleanup_reports/
+_stock_verification_reports/
+_clean_runtime_smoke/
+reports/
+backups/
+*.bak
+*.backup
+*.backup_*
+*~
+
+# Runtime state and logs
+data/media/outputs/
+data/media/profiles.json
+data/media/references.json
+data/logs/
+data/runtime/
+data/voice/models/
+data/voice/*.log
+logs/
+runtime/
+*.log
+
+# Personal/runtime databases
+data/**/*.db
+data/**/*.db-wal
+data/**/*.db-shm
+data/**/*.sqlite
+data/**/*.sqlite-wal
+data/**/*.sqlite-shm
+data/**/*.sqlite3
+data/**/*.sqlite3-wal
+data/**/*.sqlite3-shm
+
+# Distributed technical knowledge databases
+# Reviewed technical visual rules may be included explicitly.
+!data/visual_prompt_knowledge/visual_rules.sqlite3
+
+# External runtimes and model weights
+Ollama/
+external/
+ComfyUI*/
+models/
+checkpoints/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# Credentials and developer-local settings
+.env
+.env.*
+!.env.example
+*credentials*
+*secrets*
+*.key
+*.pem
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

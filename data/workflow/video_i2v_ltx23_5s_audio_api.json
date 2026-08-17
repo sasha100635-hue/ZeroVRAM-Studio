@@ -1,0 +1,414 @@
+{
+  "107": {
+    "inputs": {
+      "frame_rate": [
+        "285",
+        0
+      ],
+      "positive": [
+        "121",
+        0
+      ],
+      "negative": [
+        "110",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning",
+    "_meta": {
+      "title": "LTX CONDITIONING / 12 FPS"
+    }
+  },
+  "108": {
+    "inputs": {
+      "width": [
+        "292",
+        0
+      ],
+      "height": [
+        "293",
+        0
+      ],
+      "length": [
+        "291",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo",
+    "_meta": {
+      "title": "VIDEO LATENT 288x512 / 61 frames (~5.1s)"
+    }
+  },
+  "110": {
+    "inputs": {
+      "text": "blurry, low quality, low resolution, distorted face, deformed body, extra limbs, bad anatomy, bad hands, duplicate person, flickering face, unstable background, glitch, warped motion, plastic skin, cartoon, anime, text, watermark, logo",
+      "clip": [
+        "190",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "NEGATIVE PROMPT"
+    }
+  },
+  "113": {
+    "inputs": {
+      "noise": [
+        "115",
+        0
+      ],
+      "guider": [
+        "129",
+        0
+      ],
+      "sampler": [
+        "137",
+        0
+      ],
+      "sigmas": [
+        "359",
+        0
+      ],
+      "latent_image": [
+        "362",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SAMPLER (8 sigma intervals)"
+    }
+  },
+  "115": {
+    "inputs": {
+      "noise_seed": 43
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "SEED (fixed 43)"
+    }
+  },
+  "121": {
+    "inputs": {
+      "text": "Style: realistic cinematic - The subject in the reference image comes alive with natural, subtle movement. The subject smiles gently toward the camera, with hair and clothing moving softly in the breeze. Stable background, realistic lighting, smooth motion, steady camera, natural facial movement. Ambient audio: soft city ambience, gentle wind, subtle clothing rustle, natural synchronized environmental sound. Maintain continuous coherent ambient audio for the full 5-second duration, with no unintended silence or abrupt audio cuts.",
+      "clip": [
+        "190",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "POSITIVE PROMPT — PERSONAL 5s (manual/API)"
+    }
+  },
+  "127": {
+    "inputs": {
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 32,
+      "temporal_overlap": 8,
+      "samples": [
+        "363",
+        0
+      ],
+      "vae": [
+        "184",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "TILED VAE DECODE / temporal 32 / PERSONAL 5s"
+    }
+  },
+  "129": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "329",
+        0
+      ],
+      "positive": [
+        "107",
+        0
+      ],
+      "negative": [
+        "107",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG 1"
+    }
+  },
+  "137": {
+    "inputs": {
+      "sampler_name": "euler_ancestral_cfg_pp"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "140": {
+    "inputs": {
+      "frame_rate": [
+        "285",
+        0
+      ],
+      "loop_count": 0,
+      "filename_prefix": "LTX_PERSONAL_8GB_9x16_5s_AUDIO",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "save_metadata": true,
+      "trim_to_audio": false,
+      "pingpong": false,
+      "save_output": true,
+      "images": [
+        "127",
+        0
+      ],
+      "audio": [
+        "364",
+        0
+      ]
+    },
+    "class_type": "VHS_VideoCombine",
+    "_meta": {
+      "title": "SAVE MP4 H264 WITH GENERATED AUDIO / 12 FPS / ~5.1s"
+    }
+  },
+  "161": {
+    "inputs": {
+      "strength": 0.7,
+      "bypass": [
+        "290",
+        0
+      ],
+      "vae": [
+        "184",
+        0
+      ],
+      "image": [
+        "162",
+        0
+      ],
+      "latent": [
+        "108",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "162": {
+    "inputs": {
+      "img_compression": 18,
+      "image": [
+        "165",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess",
+    "_meta": {
+      "title": "LTXVPreprocess"
+    }
+  },
+  "165": {
+    "inputs": {
+      "width": [
+        "292",
+        0
+      ],
+      "height": [
+        "293",
+        0
+      ],
+      "upscale_method": "nearest-exact",
+      "keep_proportion": "crop",
+      "pad_color": "0, 0, 0",
+      "crop_position": "center",
+      "divisible_by": 32,
+      "device": "cpu",
+      "image": [
+        "167",
+        0
+      ]
+    },
+    "class_type": "ImageResizeKJv2",
+    "_meta": {
+      "title": "IMAGE RESIZE 288x512"
+    }
+  },
+  "167": {
+    "inputs": {
+      "image": "localnex_20260622_111741_8df06e90.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "INPUT IMAGE (9:16 crop)"
+    }
+  },
+  "184": {
+    "inputs": {
+      "vae_name": "LTX23_video_vae_bf16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "LTX VIDEO VAE"
+    }
+  },
+  "190": {
+    "inputs": {
+      "clip_name1": "gemma_3_12B_it_fp4_mixed.safetensors",
+      "clip_name2": "ltx-2.3_text_projection_bf16.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "GEMMA + LTX TEXT ENCODERS"
+    }
+  },
+  "285": {
+    "inputs": {
+      "value": 12
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "FPS"
+    }
+  },
+  "290": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "I2V ENABLED (false = use image)"
+    }
+  },
+  "291": {
+    "inputs": {
+      "value": 61
+    },
+    "class_type": "INTConstant",
+    "_meta": {
+      "title": "FRAMES 61 (~5.1s at 12 FPS)"
+    }
+  },
+  "292": {
+    "inputs": {
+      "value": 288
+    },
+    "class_type": "INTConstant",
+    "_meta": {
+      "title": "WIDTH (9:16)"
+    }
+  },
+  "293": {
+    "inputs": {
+      "value": 512
+    },
+    "class_type": "INTConstant",
+    "_meta": {
+      "title": "HEIGHT (9:16)"
+    }
+  },
+  "329": {
+    "inputs": {
+      "unet_name": "ltx-2.3-22b-distilled_transformer_only_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "LTX FP8 MODEL (local safetensors)"
+    }
+  },
+  "359": {
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "ManualSigmas"
+    }
+  },
+  "360": {
+    "inputs": {
+      "ckpt_name": "LTX23_audio_vae_bf16.safetensors"
+    },
+    "class_type": "LTXVAudioVAELoader",
+    "_meta": {
+      "title": "LOAD LTX AUDIO VAE / VOCODER"
+    }
+  },
+  "361": {
+    "inputs": {
+      "frames_number": [
+        "291",
+        0
+      ],
+      "frame_rate": 12,
+      "batch_size": 1,
+      "audio_vae": [
+        "360",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio",
+    "_meta": {
+      "title": "EMPTY AUDIO LATENT / 61 FRAMES / 12 FPS"
+    }
+  },
+  "362": {
+    "inputs": {
+      "video_latent": [
+        "161",
+        0
+      ],
+      "audio_latent": [
+        "361",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "COMBINE VIDEO + AUDIO LATENTS"
+    }
+  },
+  "363": {
+    "inputs": {
+      "av_latent": [
+        "113",
+        0
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "SEPARATE VIDEO + AUDIO LATENTS"
+    }
+  },
+  "364": {
+    "inputs": {
+      "samples": [
+        "363",
+        1
+      ],
+      "audio_vae": [
+        "360",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode",
+    "_meta": {
+      "title": "DECODE GENERATED AUDIO"
+    }
+  }
+}

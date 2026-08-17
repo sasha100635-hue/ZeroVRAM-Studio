@@ -1,0 +1,107 @@
+{
+  "1": {
+    "inputs": {
+      "ckpt_name": "WAI-Nsfw-Illustrious-15.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Animagine XL 4.0 Opt"
+    }
+  },
+  "2": {
+    "inputs": {
+      "text": "close-up of wet pink catgirl pussy with user penis inside, soaking wet, glistening fluids dripping down thighs, intense arousal, pleasure, pastel pink hair covering shoulders, large pink-violet eyes looking down, fluffy ears twitching, wearing bow and choker, soft morning light, cherry blossom petals in wind, detailed anime anatomy, realistic skin texture but stylized cel shading, full body view",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive Prompt"
+    }
+  },
+  "4": {
+    "inputs": {
+      "text": "adult woman, human only, mature features, western comics style, 3d render, thick lines, flat colors, blurry, watermark, signature, text, low quality, bad anatomy, extra fingers, ugly face, dry skin, no fluids, abstract organ, disconnected limbs, barefoot (optional), nude background (focus on character)",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative Prompt"
+    }
+  },
+  "6": {
+    "inputs": {
+      "seed": 149942160933423,
+      "steps": 40,
+      "cfg": 3.5,
+      "sampler_name": "euler",
+      "scheduler": "karras",
+      "denoise": 1,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "latent_image": [
+        "10",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "Animagine TXT2IMG KSampler"
+    }
+  },
+  "7": {
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Checkpoint VAE Decode"
+    }
+  },
+  "8": {
+    "inputs": {
+      "filename_prefix": "Yumiko_Animagine_TXT2IMG",
+      "images": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Yumiko Anime TXT2IMG Image"
+    }
+  },
+  "10": {
+    "inputs": {
+      "width": 896,
+      "height": 1152,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent 896x1152"
+    }
+  }
+}

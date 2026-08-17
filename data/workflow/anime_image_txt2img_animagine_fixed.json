@@ -1,0 +1,107 @@
+{
+  "1": {
+    "inputs": {
+      "ckpt_name": "animagine-xl-4.0-opt.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Animagine XL 4.0 Opt"
+    }
+  },
+  "2": {
+    "inputs": {
+      "text": "masterpiece, best quality, anime adult woman, full body character, standing pose, fully visible face and body, centered composition, normal portrait framing, looking at viewer, cute casual outfit, clean simple background, detailed face, detailed eyes, natural anatomy, soft lighting, single character",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive Prompt"
+    }
+  },
+  "4": {
+    "inputs": {
+      "text": "low quality, worst quality, blurry, watermark, text, logo, close-up, extreme close-up, body focus, cropped body, cropped head, head out of frame, split screen, panel layout, triptych, multiple panels, abstract body, gem, jewelry on skin, chain, latex, wet skin, shiny skin, oil, nude, nsfw, explicit, ass focus, hips focus, crotch focus, back view, from behind, deformed anatomy, bad anatomy, extra limbs, missing limbs, bad hands, extra fingers",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative Prompt"
+    }
+  },
+  "6": {
+    "inputs": {
+      "seed": 567357392636959,
+      "steps": 30,
+      "cfg": 5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "latent_image": [
+        "10",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "Animagine TXT2IMG KSampler"
+    }
+  },
+  "7": {
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Checkpoint VAE Decode"
+    }
+  },
+  "8": {
+    "inputs": {
+      "filename_prefix": "Yumiko_Animagine_TXT2IMG",
+      "images": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Yumiko Anime TXT2IMG Image"
+    }
+  },
+  "10": {
+    "inputs": {
+      "width": 896,
+      "height": 1152,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent 896x1152"
+    }
+  }
+}

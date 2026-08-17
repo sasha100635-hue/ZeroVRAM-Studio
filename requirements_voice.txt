@@ -1,0 +1,5 @@
+numpy==1.26.4
+sounddevice>=0.5,<1
+soundfile>=0.12,<1
+faster-whisper>=1.1,<2
+omegaconf>=2.3,<3
