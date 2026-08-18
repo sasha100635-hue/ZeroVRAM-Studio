@@ -5,6 +5,17 @@
 > ZeroVRAM Studio is currently an early demonstration build.
 > The application is under active development and is not yet feature-complete.
 
+<p align="center">
+  <img src="docs/screenshots/zerovram-studio-images-ui.png" alt="ZeroVRAM Studio Images interface" width="100%">
+</p>
+
+## Image Generation
+
+![ZeroVRAM Studio Image Generation](docs/screenshots/zerovram-studio-image-generation.png)
+
+## Example Output
+
+![ZeroVRAM Studio Generated Result](docs/screenshots/zerovram-studio-generated-result.png)
 ## Current Demo Status
 
 ZeroVRAM Studio currently provides a shared AI-assisted image Prompt Writer
